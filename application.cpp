@@ -26,4 +26,4 @@ namespace ElectronicsShop {
 			menu->show();
 		}
 	}
-}
+}a
