@@ -1,0 +1,2 @@
+1|user|2025-12-05|7494|
+2|user|2025-12-05|7494|Phone|Xiaomi Redmi Note 15|799|тел|5|Redmi Note;Laptop|Honor Magicbook x16|3499|классный ноут|1|Intel Core i5;

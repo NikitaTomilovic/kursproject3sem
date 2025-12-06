@@ -1,0 +1,4 @@
+Phone|Xiaomi Redmi Note 15|799|тел|5|Redmi Note
+Phone|Iphome 15 Pro|2000|/|8|Iphone
+Laptop|Honor Magicbook x16|3499|классный ноут|4|Intel Core i5
+Phone|Iphone 15|2000|1|4|Iphone
